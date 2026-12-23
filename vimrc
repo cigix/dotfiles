@@ -96,10 +96,10 @@ set autoread
 
 " ###   AUTOCOMMANDS   ###
 " rules per filetype
-au Filetype * set expandtab tabstop=2 shiftwidth=2 softtabstop=2 colorcolumn=81
+au Filetype * set expandtab tabstop=2 shiftwidth=2 softtabstop=2
 au Filetype make,automake set noexpandtab tabstop=8 shiftwidth=8 softtabstop=8
 au Filetype python,sh set tabstop=4 shiftwidth=4 softtabstop=4
-au Filetype c,cpp set tw=80 fdm=syntax com=s:/*,m:**,ex:*/ textwidth=80
+au Filetype c,cpp set tw=80 fdm=syntax com=s:/*,m:**,ex:*/ textwidth=80 colorcolumn=81
 au FileType php,javascript set ts=4 sw=4
 au FileType tex set fdm=indent
 au FileType gitcommit set tw=70
@@ -108,5 +108,5 @@ au Filetype mail set colorcolumn=73
 au Filetype java set ts=8 sw=4 sts=4 colorcolumn=121
 au Filetype rust set ts=8 sw=4 sts=4
 " shortcut to insert matching curly brackets when edditing C/C++ files
-au Filetype c,cpp,java inoremap {<Enter> <CR>{<CR>}<Esc>O
+au Filetype c,cpp,java,rust inoremap {<Enter> <CR>{<CR>}<Esc>O
 au Filetype rust inoremap {<Enter> {<CR>a<C-o>o}<Up><C-o>^<Del>

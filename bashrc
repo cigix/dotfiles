@@ -57,6 +57,8 @@ alias ma,='man'
 alias emptyswap='sudo swapoff -a; sudo swapon -a'
 alias rsync='rsync -ahh --info=progress2'
 alias dig='echo "Use drill"; :'
+alias dd='dd status=progress oflag=sync'
+alias cwatch='RUSTFLAGS="-Aunused" cargo watch -c'
 
 mkcd ()
 {
